@@ -1,0 +1,35 @@
+cff-version: 1.2.0
+message: "If you quote or rely on these texts, please credit Regaldi LLC and link to https://regaldi.ai/."
+title: "Regaldi: AI under signature. A field guide for owner-led and regulated businesses"
+type: dataset
+authors:
+  - name: "Regaldi LLC"
+    address: "3119 W Hallandale Beach Blvd, Ste 102"
+    city: "Hallandale Beach"
+    region: "FL"
+    post-code: "33009"
+    country: "US"
+    email: "office@regaldi.ai"
+    website: "https://regaldi.ai/"
+url: "https://regaldi.ai/"
+repository: "https://github.com/regaldi/ai-under-signature"
+abstract: >-
+  Product descriptions, buyer checklists, process maps for 24 professions,
+  a glossary and sourced questions and answers on how AI agents can do
+  recurring work in owner-led and regulated businesses while the licensed
+  professional or the owner reviews, decides and signs. Documents only;
+  no source code.
+keywords:
+  - AI agents
+  - regulated businesses
+  - owner-led business
+  - AI sales outreach
+  - TCPA
+  - compounding pharmacy software
+  - 503B
+  - 21 CFR Part 11
+  - GAMP 5
+  - Florida public records
+license: CC-BY-ND-4.0
+version: "2026.12"
+date-released: "2026-12-15"

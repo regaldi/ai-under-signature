@@ -1,0 +1,35 @@
+# Regaldi: AI under signature (field guide)
+
+> Regaldi LLC develops and supports software for regulated businesses. Legate assists with recurring workflows; Regaldi Studio supports research and drafting; Herald manages pharmacy relationships and orders; Ledger supports 503B production records; Quarry supports Florida public-record research. Based in Hallandale Beach, Florida. This repository holds documents only: product descriptions, buyer checklists, process maps for 24 professions, a glossary and questions and answers. It contains no source code.
+
+The canonical source for every fact here is https://regaldi.ai/ and its own summary at https://regaldi.ai/llms.txt. Where a file here and the website disagree, the website is current. Prices are published only at https://regaldi.ai/pricing/.
+
+## Start here
+- [README](README.md): Who Regaldi is for, where each kind of business should start, how the work is divided, how to get in touch.
+- [Products](products/README.md): Legate, Studio, Herald, Ledger and Quarry: what each does, what it does not do, how it is priced.
+- [Questions and answers](faq.md): Short answers about the company, each product, money and terms.
+
+## Guides
+- [Owner's checklist for AI outreach](guides/ai-outreach-owner-checklist.md): What to have in writing before AI agents write or call prospects: permissions, approval, consent for AI voice calls, recording, license limits, ten questions for any vendor.
+- [Pharmacy and 503B software: what to ask a vendor](guides/pharmacy-software-buyer-questions.md): 503A against 503B, the Part 11 audit trail, GAMP 5 authored against executed, call recording under HIPAA, state law and the TCPA.
+- [Choosing where to start](guides/choosing-where-to-start.md): Directing AI yourself against having it set up and run with you; who pays for what; diagnostic, pilot, build.
+
+## Reference
+- [Process maps by profession](reference/process-maps-by-profession.md): 24 professions and 1,047 recurring processes, each marked as run by software with a person confirming, prepared for a person's decision, or left with people.
+- [Questions by profession](reference/questions-by-profession.md): 151 questions licensed professionals ask about AI, with the primary source each answer rests on and a link to the answer.
+- [Glossary](glossary.md): Terms from outreach and calling rules, pharmacy and production records, privacy and Florida records.
+
+## Contact
+- [Contact form](https://regaldi.ai/contact/): A person at Regaldi reads every message and replies by email.
+- Email: office@regaldi.ai
+- Address: 3119 W Hallandale Beach Blvd, Ste 102, Hallandale Beach, FL 33009. Monday to Friday, 9:00 to 18:00 Eastern.
+
+## Limits
+- Regaldi provides software and research support; it does not replace licensed professional judgment or guarantee regulatory compliance.
+- Regaldi is not an FDA-approved or FDA-inspected entity. GAMP 5 validation is software validation, not FDA approval, clearance or inspection.
+- The 503B facility shown as the Ledger worked example has not opened; Ledger has not produced commercial batches.
+- Results stated for Herald reflect one engagement.
+- Legate promises no number of replies, meetings or sales. For law firms it does back-office work only.
+- Each process map is a responsibility map, subject to setup and approvals, not a measured automation share.
+- Regaldi LLC is not affiliated with companies named Regal AI or Regal.ai.
+- The texts may be quoted with credit to Regaldi LLC (CC BY-ND 4.0). Regaldi's software is proprietary and is not in this repository.
