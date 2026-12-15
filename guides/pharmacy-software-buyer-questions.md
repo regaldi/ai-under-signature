@@ -117,7 +117,7 @@ In Regaldi's process map for pharmacies, 38 recurring processes are listed. The 
 
 ## Where Regaldi fits
 
-Regaldi Herald is a CRM for the dispensing pharmacy, in production at a compounding pharmacy since 2025. Regaldi Ledger is an ERP for 503B sterile production: built, with a GAMP 5 Category 5 validation package authored, and awaiting facility activation. Regaldi is a software and implementation practice. It is not an FDA-approved or FDA-inspected entity and does not practice pharmacy.
+Regaldi builds pharmacy systems to order, through an implementation. Regaldi Herald is a CRM for the dispensing pharmacy, in production at a compounding pharmacy since 2025. Regaldi Ledger is an ERP for 503B sterile production: built, with a GAMP 5 Category 5 validation package authored, and awaiting facility activation. Regaldi is a software and implementation practice. It is not an FDA-approved or FDA-inspected entity and does not practice pharmacy.
 
 An engagement starts with a diagnostic of one workflow. [Request a diagnostic discussion](https://regaldi.ai/pricing/?utm_source=github&utm_medium=referral&utm_campaign=field-guide) or write to office@regaldi.ai. Please do not send patient information.
 

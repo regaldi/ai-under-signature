@@ -22,9 +22,9 @@ Terms used across these pages, in plain words. General information, not legal ad
 
 **Studio.** A desktop AI workspace for Mac and Windows and the control desk for Legate and Quarry. [regaldi.ai/studio](https://regaldi.ai/studio/)
 
-**Herald.** A compounding-pharmacy CRM. It looks after the clients a business already has. [regaldi.ai/herald](https://regaldi.ai/herald/)
+**Herald.** A compounding-pharmacy CRM that Regaldi built to order. It looks after the clients a business already has. [regaldi.ai/herald](https://regaldi.ai/herald/)
 
-**Ledger.** A 503B sterile-compounding ERP and system of record. [regaldi.ai/ledger](https://regaldi.ai/ledger/)
+**Ledger.** A 503B sterile-compounding ERP and system of record that Regaldi built to order. [regaldi.ai/ledger](https://regaldi.ai/ledger/)
 
 **Quarry.** Florida land and public-records research. [regaldi.ai/labs/quarry](https://regaldi.ai/labs/quarry/)
 

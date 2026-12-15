@@ -6,7 +6,7 @@ The canonical source for every fact here is https://regaldi.ai/ and its own summ
 
 ## Start here
 - [README](README.md): Who Regaldi is for, where each kind of business should start, how the work is divided, how to get in touch.
-- [Products](products/README.md): Legate, Studio, Herald, Ledger and Quarry: what each does, what it does not do, how it is priced.
+- [Products](products/README.md): Legate, Studio and Quarry, and systems made to order for pharmacy and healthcare teams (Herald, a compounding-pharmacy CRM, and Ledger, a 503B ERP, were built this way): what each does, what it does not do, how it is priced.
 - [Questions and answers](faq.md): Short answers about the company, each product, money and terms.
 
 ## Guides

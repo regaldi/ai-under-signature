@@ -16,7 +16,7 @@ This repository holds documents, not code. It explains what Regaldi builds, for 
 |---|---|---|
 | An agency, B2B supplier, broker or service business that wants new clients | **Legate**, a sales department of AI agents, set up and run with you | [Products](products/README.md#regaldi-legate) · [Owner's checklist for AI outreach](guides/ai-outreach-owner-checklist.md) |
 | A pharmacy or compounding pharmacy | A diagnostic, then a pilot on prescriber outreach | [Pharmacy software: questions to ask a vendor](guides/pharmacy-software-buyer-questions.md) |
-| A 503B facility or pharmaceutical manufacturer | A diagnostic | [Products: Ledger](products/README.md#regaldi-ledger) |
+| A 503B facility or pharmaceutical manufacturer | A diagnostic | [Made to order: Ledger](products/README.md#ledger) |
 | A clinic or medical practice | A diagnostic, or Legate for non-clinical correspondence | [Process maps](reference/process-maps-by-profession.md) |
 | A law firm in Florida | Quarry for public-records research. Legate for back-office work only, with no outreach to prospective clients | [Questions by profession](reference/questions-by-profession.md#law-firms) |
 | A title agency, broker or investor in Florida | Quarry briefs and dossiers | [Products: Quarry](products/README.md#regaldi-quarry) |
@@ -40,15 +40,15 @@ The same rule runs through every product: **the software prepares the work; the 
 
 ---
 
-## The products, in one table
+## What Regaldi offers
 
 | Product | What it is | Who it is for | Status |
 |---|---|---|---|
 | [Regaldi Legate](https://regaldi.ai/legate/) | A sales department of AI agents. It studies the business, researches prospects and prepares outreach by email, social networks and phone, inside written permissions | Owner-led businesses that want new clients | New. Set up and run with you |
 | [Regaldi Studio](https://regaldi.ai/studio/) | A desktop AI workspace for Mac and Windows, with tested skills already installed. Also the control desk for Legate and Quarry | People who direct the work themselves: content, research, documents, video | Access set up individually after a short call |
-| [Regaldi Herald](https://regaldi.ai/herald/) | A compounding-pharmacy CRM for prescriber relationships and orders | Compounding pharmacies | In production at a compounding pharmacy since 2025 |
-| [Regaldi Ledger](https://regaldi.ai/ledger/) | A 503B sterile-compounding ERP and system of record with 21 CFR Part 11 controls | 503B outsourcing facilities | Built, validation package authored, awaiting facility activation |
 | [Regaldi Quarry](https://regaldi.ai/labs/quarry/) | Florida land and public-records research with citations, sold by the order | Attorneys, title agencies, brokers and auction investors in Florida | Research by the order. Florida only |
+
+**Systems made to order.** For pharmacy and healthcare teams Regaldi also builds systems to the client's own procedures, delivered through an implementation rather than sold as a product. Two have been built this way: [Herald](https://regaldi.ai/herald/), a compounding-pharmacy CRM, in production at a compounding pharmacy since 2025, and [Ledger](https://regaldi.ai/ledger/), a 503B sterile-compounding ERP and system of record, built and awaiting facility activation. See [made to order](products/README.md#systems-made-to-order).
 
 Details: [products/README.md](products/README.md). Prices and what each covers: [regaldi.ai/pricing](https://regaldi.ai/pricing/).
 
@@ -58,7 +58,7 @@ Details: [products/README.md](products/README.md). Prices and what each covers: 
 
 | File | What you get |
 |---|---|
-| [products/README.md](products/README.md) | Each product: what it does, what it does not do, how it is priced |
+| [products/README.md](products/README.md) | Legate, Studio and Quarry, and the systems made to order: what each does, what it does not do, how it is priced |
 | [guides/ai-outreach-owner-checklist.md](guides/ai-outreach-owner-checklist.md) | What an owner should have in writing before AI agents write or call prospects |
 | [guides/pharmacy-software-buyer-questions.md](guides/pharmacy-software-buyer-questions.md) | 503A or 503B, Part 11 audit trails, GAMP 5, call recording: what to ask any vendor |
 | [guides/choosing-where-to-start.md](guides/choosing-where-to-start.md) | Do it yourself or hand it over: comparison tables |

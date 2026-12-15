@@ -64,6 +64,9 @@ No. An implementation starts with a diagnostic, and its fee is credited once tow
 
 ## Pharmacy and 503B
 
+**Does Regaldi build systems to order?**
+Yes. For pharmacy and healthcare teams Regaldi builds systems to the client's own procedures, delivered through an implementation: diagnostic, pilot, build, operate. Herald and Ledger were built this way. They are not sold as separate products. Source: [regaldi.ai/pricing](https://regaldi.ai/pricing/).
+
 **What is Regaldi Herald?**
 A CRM for compounding pharmacies that holds the order pipeline and the prescriber relationships in one system. It has been in production at a seventeen-year compounding pharmacy since 2025. Source: [regaldi.ai/herald](https://regaldi.ai/herald/).
 
