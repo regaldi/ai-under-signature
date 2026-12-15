@@ -11,7 +11,7 @@ In plain words, and without replacing the license itself:
 
 ## What this license does not cover
 
-- **No software is licensed here.** This repository contains documents only. Regaldi's products (Legate, Regaldi Studio, Herald, Ledger, Quarry), their source code, configurations, prompts, skills and internal methods are proprietary, are not in this repository, and are made available only under a written agreement with Regaldi LLC.
+- **No software is licensed here.** This repository contains documents only. Regaldi's products and made-to-order systems (Legate, Regaldi Studio, Quarry, Herald, Ledger), their source code, configurations, prompts, skills and internal methods are proprietary, are not in this repository, and are made available only under a written agreement with Regaldi LLC.
 - **Names and marks.** "Regaldi", "Regaldi Legate", "Regaldi Studio", "Regaldi Herald", "Regaldi Ledger", "Regaldi Quarry" and the Regaldi logo identify Regaldi LLC and its products. This license gives no right to use them except to credit the source.
 - **Third-party material.** Statutes, regulations and agency documents linked from these pages belong to their publishers and are not covered by this license.
 - **No advice.** The texts are general information. They are not legal, regulatory, tax, medical or insurance advice.

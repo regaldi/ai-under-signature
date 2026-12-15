@@ -1,18 +1,17 @@
 # Regaldi products
 
-Five products, one rule: the software prepares the work, and a person reviews, decides and signs.
+Three products and systems made to order. One rule: the software prepares the work, and a person reviews, decides and signs.
 
 Amounts are published on one page only, [regaldi.ai/pricing](https://regaldi.ai/pricing/). This file explains how each product is priced, not how much.
 
-| Product | In one line | Sold |
+| | In one line | Sold |
 |---|---|---|
 | [Legate](#regaldi-legate) | A sales department of AI agents, set up and run with you | On its own |
 | [Studio](#regaldi-studio) | A desktop AI workspace and control desk | On its own |
-| [Herald](#regaldi-herald) | A compounding-pharmacy CRM | As part of an implementation |
-| [Ledger](#regaldi-ledger) | A 503B sterile-compounding ERP and system of record | As part of an implementation |
 | [Quarry](#regaldi-quarry) | Florida land and public-records research | By the order |
+| [Systems made to order](#systems-made-to-order) | Systems built to a pharmacy or healthcare team's own procedures. Built so far: Herald, a compounding-pharmacy CRM, and Ledger, a 503B ERP | Through an implementation |
 
-Legate looks for new clients. Herald looks after the clients you already have. Ledger holds the production record. Studio is where you see and direct the work. Quarry reads Florida's public records.
+Legate looks for new clients. Studio is where you see and direct the work. Quarry reads Florida's public records. Where a regulated operation needs its own system, Regaldi builds it to order.
 
 ---
 
@@ -76,7 +75,25 @@ Legate looks for new clients. Herald looks after the clients you already have. L
 
 ---
 
-## Regaldi Herald
+## Regaldi Quarry
+
+**What it is.** Florida land and public-records research, sold by the order: a parcel brief or a research dossier. Page: [regaldi.ai/labs/quarry](https://regaldi.ai/labs/quarry/).
+
+**What it reads.** Tax-deed and foreclosure auction lots in forty of Florida's sixty-seven counties, collected on a nightly schedule and linked to parcels where a match is available. Flood zones from FEMA, contamination sites from the Florida Department of Environmental Protection, and state and federal layers for evacuation zones, schools and hospitals.
+
+**What a dossier holds.** The parcel and its record. The recorded chain of deeds. Mortgages, liens, judgments and lis pendens as published. The entity and officers behind an owner. Court cases in the counties that publish their dockets. Every line carries its source, and gaps are named.
+
+**What it is not.** Not a title search, a title opinion, a commitment or title insurance. Not an appraisal or a recommendation to buy. Not a data feed for resale. Florida only. Quarry contacts nobody.
+
+**How it is priced.** By the order, scoped in writing before work begins. Three dossiers can be ordered together for a matter or a shortlist.
+
+---
+
+## Systems made to order
+
+For pharmacy and healthcare teams, Regaldi builds systems to the client's own procedures. They are not sold as separate products and have no separate published price. They are delivered through an implementation: diagnostic, pilot, build, operate. Two systems have been built this way and are described below as examples of the work.
+
+### Herald
 
 **What it is.** A CRM for compounding pharmacies: the order pipeline from entry to shipment, and the prescriber book with outreach, follow-up and attribution, in one system. Page: [regaldi.ai/herald](https://regaldi.ai/herald/).
 
@@ -88,7 +105,7 @@ Legate looks for new clients. Herald looks after the clients you already have. L
 
 ---
 
-## Regaldi Ledger
+### Ledger
 
 **What it is.** A 503B sterile-compounding ERP and system of record with 21 CFR Part 11 controls designed in. Page: [regaldi.ai/ledger](https://regaldi.ai/ledger/).
 
@@ -102,7 +119,7 @@ More: [compliance architecture, provision by provision](https://regaldi.ai/syste
 
 ---
 
-## Implementation for pharmacy and healthcare teams
+### How an implementation runs
 
 One critical workflow first. Review the evidence before expanding. Every later stage is optional.
 
@@ -110,24 +127,10 @@ One critical workflow first. Review the evidence before expanding. Every later s
 |---|---|---|
 | **Diagnostic** | The first workflow to improve, agreed together, with its baseline. A map of processes and data, a demonstration on your own example, acceptance criteria and an estimate. The fee is credited once toward the project. If you stop here, you keep the report | Two to three weeks |
 | **Pilot** | Changes to that one workflow running inside your operation, measured against criteria agreed before work starts | One process |
-| **Build** | The full build, all four together: Herald, Ledger, Legate and Studio, configured to your own SOPs | In stages |
+| **Build** | The full build, configured to your own SOPs: the made-to-order systems together with Legate and Studio | In stages |
 | **Operate** | Support and maintenance, or regular operation and development with your team | Ongoing |
 
 Amounts for each stage: [regaldi.ai/pricing](https://regaldi.ai/pricing/).
-
----
-
-## Regaldi Quarry
-
-**What it is.** Florida land and public-records research, sold by the order: a parcel brief or a research dossier. Page: [regaldi.ai/labs/quarry](https://regaldi.ai/labs/quarry/).
-
-**What it reads.** Tax-deed and foreclosure auction lots in forty of Florida's sixty-seven counties, collected on a nightly schedule and linked to parcels where a match is available. Flood zones from FEMA, contamination sites from the Florida Department of Environmental Protection, and state and federal layers for evacuation zones, schools and hospitals.
-
-**What a dossier holds.** The parcel and its record. The recorded chain of deeds. Mortgages, liens, judgments and lis pendens as published. The entity and officers behind an owner. Court cases in the counties that publish their dockets. Every line carries its source, and gaps are named.
-
-**What it is not.** Not a title search, a title opinion, a commitment or title insurance. Not an appraisal or a recommendation to buy. Not a data feed for resale. Florida only. Quarry contacts nobody.
-
-**How it is priced.** By the order, scoped in writing before work begins. Three dossiers can be ordered together for a matter or a shortlist.
 
 ---
 
